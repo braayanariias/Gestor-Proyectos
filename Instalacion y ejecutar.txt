@@ -1,0 +1,3 @@
+1. abrir el proyecto con su editor de código favorito
+2. Ejecutar con la consola de comandos npm install
+3. para correr el proyecto ejecutar ng serve -o

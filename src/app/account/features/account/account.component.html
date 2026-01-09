@@ -1,0 +1,30 @@
+<section class="bg-gray-50 dark:bg-gray-900 min-h-screen">
+  <div class="container mx-auto px-4 py-8">
+    <div class="max-w-2xl mx-auto mt-10 p-6 bg-gray-800 rounded-lg shadow-md">
+      <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-white">Administrar cuenta</h2>
+
+      <div class="mb-6">
+        <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-white">Cambiar contraseña:</h3>
+        <form [formGroup]="form">
+          <div class="mb-4">
+            <label for="newPassword" class="block mb-2 text-sm font-medium text-gray-300">Nueva contraseña:</label>
+            <input type="password" id="newPassword"
+                   class="bg-gray-700 border border-gray-600 text-white text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                   required formControlName="newPassword">
+          </div>
+          <div class="mb-6">
+            <label for="confirmPassword" class="block mb-2 text-sm font-medium text-gray-300">Confirmar
+              contraseña:</label>
+            <input type="password" id="confirmPassword"
+                   class="bg-gray-700 border border-gray-600 text-white text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                   required formControlName="confirmPassword">
+          </div>
+          <button (click)="changePassword()"
+            class="w-full sm:w-auto text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center transition-colors duration-200">
+            Cambiar contraseña
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
